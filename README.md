@@ -34,7 +34,6 @@ twitter_sentiment_analysis/
 │── .env                   # Stores API keys (not uploaded to GitHub)
 │── tweets_sentiment.csv   # Output CSV file
 │── sentiment_pie_chart.png # Pie chart of sentiment distribution
-│── sentiment_bar_chart.png # Bar chart of sentiment counts
 │── requirements.txt       # Project dependencies
 └── README.md              # Project documentation
 ```
@@ -45,7 +44,7 @@ twitter_sentiment_analysis/
 
 ### 1️⃣ Clone the Repository  
 ```bash
-git clone https://github.com/your-username/twitter-sentiment-analysis.git
+git clone https://github.com/DeepakSaini22/XsentimentalAnalysis.git
 cd twitter-sentiment-analysis
 ```
 
@@ -89,9 +88,6 @@ python3 demo.py
 
 Pie Chart:  
 ![Pie Chart](sentiment_pie_chart.png)  
-
-Bar Chart:  
-![Bar Chart](sentiment_bar_chart.png)  
 
 ---
 
